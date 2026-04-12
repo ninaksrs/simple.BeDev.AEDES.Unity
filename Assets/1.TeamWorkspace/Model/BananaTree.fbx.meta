@@ -8,19 +8,19 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: Material.001
-    second: {fileID: 2100000, guid: 727f87098255ad04987a60f5f08390bc, type: 2}
+    second: {fileID: 2100000, guid: e44eaef25a166f04d8c55d98afaf8894, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: Material.002
-    second: {fileID: 2100000, guid: 727f87098255ad04987a60f5f08390bc, type: 2}
+    second: {fileID: 2100000, guid: d6032b7c625979941a4e6a35794080af, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: Material.004
-    second: {fileID: 2100000, guid: 727f87098255ad04987a60f5f08390bc, type: 2}
+    second: {fileID: 2100000, guid: 48672f865146b204084693d041106b21, type: 2}
   materials:
-    materialImportMode: 2
+    materialImportMode: 1
     materialName: 0
     materialSearch: 1
     materialLocation: 1
